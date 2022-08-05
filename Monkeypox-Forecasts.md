@@ -19,7 +19,7 @@
 
 ## >>Ensemble n-subepidemic models
 
-![Uploading ensembleModels_08-03-2022.png…]()
+![ensembleModels_08-03-2022](https://user-images.githubusercontent.com/31742415/183069672-cf905614-ef20-4b0a-856f-855840e325b3.png)
 
 ## >>(log) ARIMA model
 
