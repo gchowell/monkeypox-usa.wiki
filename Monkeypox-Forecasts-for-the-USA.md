@@ -1,4 +1,10 @@
 
+Weekly forecasts are updated on Wednesdays soon after the CDC monkeypox data is updated online.
+
+Data source:
+https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
+
+
 # **Forecast 07-27-2022**
 
 ## >>Top n-subepidemic models
