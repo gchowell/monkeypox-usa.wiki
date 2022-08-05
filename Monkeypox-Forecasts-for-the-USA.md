@@ -15,8 +15,11 @@ https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
 
 ## >>(log) ARIMA model
 
+<img width="579" alt="Github - 7_27 Monkeypox log(ARIMA)" src="https://user-images.githubusercontent.com/31742415/183094092-363780f7-515d-4376-980a-5c3744d07dad.png">
+
 ## >>ARIMA model
 
+<img width="577" alt="Github - 7_27 Monkeypox ARIMA" src="https://user-images.githubusercontent.com/31742415/183094128-176acde4-2185-4d9a-9abd-8531c3fa39c4.png">
 
 # **Forecast 08-03-2022**
 
