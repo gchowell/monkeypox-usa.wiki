@@ -15,11 +15,7 @@ https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
 
 ## >>(log) ARIMA model
 
-<img width="575" alt="logARIMA-08-03-2022" src="https://user-images.githubusercontent.com/31742415/183088972-efd80c50-1340-4e77-835a-4087a1ae7a5c.png">
-
 ## >>ARIMA model
-
-<img width="572" alt="ARIMA-08-03-22" src="https://user-images.githubusercontent.com/31742415/183089004-655d7c00-6b72-42ed-b1b9-84b9cbbe30f1.png">
 
 
 # **Forecast 08-03-2022**
@@ -34,5 +30,8 @@ https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
 
 ## >>(log) ARIMA model
 
+<img width="575" alt="logARIMA-08-03-2022" src="https://user-images.githubusercontent.com/31742415/183088972-efd80c50-1340-4e77-835a-4087a1ae7a5c.png">
+
 ## >>ARIMA model
 
+<img width="572" alt="ARIMA-08-03-22" src="https://user-images.githubusercontent.com/31742415/183089004-655d7c00-6b72-42ed-b1b9-84b9cbbe30f1.png">
