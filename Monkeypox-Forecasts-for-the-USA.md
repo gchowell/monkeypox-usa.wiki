@@ -4,23 +4,6 @@ Weekly forecasts are updated on Wednesdays soon after the CDC monkeypox data is 
 Data source:
 https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
 
-
-# **Forecast 07-27-2022**
-
-## >>Top n-subepidemic models
-![topModels-07-27-2022](https://user-images.githubusercontent.com/31742415/183068886-3069ff16-776f-4f1a-ba59-55f7eb7340ca.png)
-
-## >>Ensemble n-subepidemic models
-![ensemble-07-27-2022](https://user-images.githubusercontent.com/31742415/183068957-bde98cb0-d72e-40e4-b35e-c6a93d17a9f1.png)
-
-## >>(log) ARIMA model
-
-<img width="579" alt="Github - 7_27 Monkeypox log(ARIMA)" src="https://user-images.githubusercontent.com/31742415/183094092-363780f7-515d-4376-980a-5c3744d07dad.png">
-
-## >>ARIMA model
-
-<img width="577" alt="Github - 7_27 Monkeypox ARIMA" src="https://user-images.githubusercontent.com/31742415/183094128-176acde4-2185-4d9a-9abd-8531c3fa39c4.png">
-
 # **Forecast 08-03-2022**
 
 ## >>Top n-subepidemic models
@@ -38,3 +21,21 @@ https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
 ## >>ARIMA model
 
 <img width="572" alt="ARIMA-08-03-22" src="https://user-images.githubusercontent.com/31742415/183089004-655d7c00-6b72-42ed-b1b9-84b9cbbe30f1.png">
+
+
+# **Forecast 07-27-2022**
+
+## >>Top n-subepidemic models
+![topModels-07-27-2022](https://user-images.githubusercontent.com/31742415/183068886-3069ff16-776f-4f1a-ba59-55f7eb7340ca.png)
+
+## >>Ensemble n-subepidemic models
+![ensemble-07-27-2022](https://user-images.githubusercontent.com/31742415/183068957-bde98cb0-d72e-40e4-b35e-c6a93d17a9f1.png)
+
+## >>(log) ARIMA model
+
+<img width="592" alt="Github - 7_27 Monkeypox log(ARIMA)" src="https://user-images.githubusercontent.com/31742415/183236318-6ae6f18d-8932-4406-a515-c76246b69136.png">
+
+
+## >>ARIMA model
+
+<img width="577" alt="Github - 7_27 Monkeypox ARIMA" src="https://user-images.githubusercontent.com/31742415/183094128-176acde4-2185-4d9a-9abd-8531c3fa39c4.png">
