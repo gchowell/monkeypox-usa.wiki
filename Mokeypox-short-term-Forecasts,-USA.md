@@ -2,7 +2,9 @@
 
 # **Weekly forecasts are updated on Wednesdays soon after the CDC monkeypox data is updated online.**
 
-# **Please contact [gchowell@gsu.edu](mailto:gchowell@gsu.edu) for more information.**
+# Authors: Gerardo Chowell, Amanda Bleichrodt, Sushma Dahal.
+
+# *Please contact [gchowell@gsu.edu](mailto:gchowell@gsu.edu) for more information.*
 
 Data source:
 https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
