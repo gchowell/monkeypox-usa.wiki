@@ -9,7 +9,21 @@
 Data source:
 https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
 
-# **Latest Forecast: 08-10-2022**
+# **Latest Forecast: 08-17-2022**
+
+## >>Top n-subepidemic models
+
+![top-models_08-17-22](https://user-images.githubusercontent.com/31742415/185415829-7ed5761d-5e56-49da-b62e-5ab8a426a79b.png)
+
+## >>Ensemble n-subepidemic models
+
+![ensembleModels_08-17-22](https://user-images.githubusercontent.com/31742415/185415875-c580f4f9-ce85-4764-a7c3-0b996bd9e051.png)
+
+## >>ARIMA model
+
+![ARIMA_CDC_AllWeeks](https://user-images.githubusercontent.com/31742415/185415946-1bfa4169-3e93-469a-9bc6-b991dbbbc436.png)
+
+# **Forecast: 08-10-2022**
 
 ## >>Top n-subepidemic models
 
