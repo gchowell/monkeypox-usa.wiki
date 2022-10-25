@@ -13,6 +13,20 @@ https://www.cdc.gov/poxvirus/monkeypox/response/2022/mpx-trends.html
 
 ## >>Top n-subepidemic models
 
+![TopModels-10-19-22](https://user-images.githubusercontent.com/31742415/197864653-6134f529-bd0a-4ed1-a5ed-768cc9f4f279.png)
+
+## >>Ensemble n-subepidemic models
+
+![ensemble-10-19-22](https://user-images.githubusercontent.com/31742415/197864684-5df8f248-b4dc-48c6-a8bf-885f313dc0e1.png)
+
+## >>ARIMA model
+
+![ARIMA_CDC_US_10Weeks_10_19](https://user-images.githubusercontent.com/31742415/197864880-503e15e6-8225-4a41-b686-e62df3df93ab.png)
+
+# **Forecast: 10-12-2022**
+
+## >>Top n-subepidemic models
+
 ![TopModels-10-12-22](https://user-images.githubusercontent.com/31742415/195957521-fcdb171b-7638-4292-90ba-ba0f5fb8f349.png)
 
 ## >>Ensemble n-subepidemic models
